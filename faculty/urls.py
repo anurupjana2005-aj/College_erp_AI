@@ -1,5 +1,8 @@
 from django.urls import path
-from . import views
+from .views import FacultyListView, FacultyCreateView
 
 app_name = 'faculty'
-urlpatterns = []
+urlpatterns = [
+    path('', FacultyListView.as_view(), name='faculty_list'),
+    path('add/', FacultyCreateView.as_view(), name='faculty_add'),
+]

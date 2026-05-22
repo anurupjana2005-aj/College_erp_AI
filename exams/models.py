@@ -60,7 +60,7 @@ class Result(models.Model):
 
     class Meta:
         unique_together = ['exam', 'student']
-        ordering = ['exam', 'student__roll_number']
+        ordering = ['exam', 'student']
 
     def __str__(self):
         return f"{self.student} | {self.exam} | {self.marks_obtained}"

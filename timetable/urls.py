@@ -1,5 +1,8 @@
 from django.urls import path
-from . import views
+from .views import TimetableCreateView, TimetableListView
 
 app_name = 'timetable'
-urlpatterns = []
+urlpatterns = [
+    path('', TimetableCreateView.as_view(), name='timetable'),
+    path('list/', TimetableListView.as_view(), name='timetable_list'),
+]
